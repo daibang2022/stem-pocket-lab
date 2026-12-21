@@ -1,0 +1,50 @@
+{
+  "gauge": {
+    "clean": {
+      "pxErrAt512": 0.646,
+      "maePctFs": 0.871,
+      "kindAcc": 1.0
+    },
+    "phone_stress": {
+      "pxErrAt512": 0.684,
+      "maePctFs": 0.879,
+      "kindAcc": 1.0
+    },
+    "gate": {
+      "passed": true,
+      "baseline_v1": {
+        "kindAcc": 1.0,
+        "maePctFs": 0.801,
+        "pxErrAt512": 0.445
+      },
+      "deltas_vs_v1": {
+        "kindAcc": 0.0,
+        "maePctFs": 0.07,
+        "pxErrAt512": 0.201
+      }
+    }
+  },
+  "meniscus": {
+    "clean": {
+      "pxErrAt512": 1.191,
+      "maePctFs": 0.606,
+      "meniscusDice": 0.9384
+    },
+    "phone_stress": {
+      "pxErrAt512": 1.295,
+      "maePctFs": 0.613,
+      "meniscusDice": 0.9327
+    },
+    "gate": {
+      "passed": true,
+      "baseline_v1": {
+        "meniscusDice": 0.9409,
+        "maePctFs": 0.686
+      },
+      "deltas_vs_v1": {
+        "meniscusDice": -0.0025,
+        "maePctFs": -0.08
+      }
+    }
+  }
+}

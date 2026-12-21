@@ -1,0 +1,40 @@
+{
+  "model": "mobilenetv3_small_100",
+  "version": "1.0.0",
+  "license": "Apache-2.0",
+  "inputSize": 384,
+  "maskSize": 64,
+  "mean": [
+    0.485,
+    0.456,
+    0.406
+  ],
+  "std": [
+    0.229,
+    0.224,
+    0.225
+  ],
+  "keypointNames": [
+    "ref_low",
+    "ref_mid",
+    "ref_high",
+    "meniscus_center",
+    "meniscus_rim"
+  ],
+  "maskChannels": [
+    "liquid",
+    "meniscus_band"
+  ],
+  "outputNames": {
+    "keypoints": "keypoints",
+    "conf": "conf",
+    "maskLogits": "mask_logits"
+  },
+  "onnxParityMaxDiff": 4e-05,
+  "testMetrics": {
+    "pxErrAt512": 1.179,
+    "maePctFs": 0.58,
+    "meniscusDice": 0.9412,
+    "blankConfMax": 0.1353
+  }
+}

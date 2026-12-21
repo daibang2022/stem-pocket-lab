@@ -1,0 +1,42 @@
+{
+  "kpts": {
+    "clean": {
+      "pxErrAt512": 0.857
+    },
+    "phone_stress": {
+      "pxErrAt512": 0.935
+    },
+    "gate": {
+      "passed": true,
+      "baseline_v1": {
+        "pxErrAt512": 0.986
+      },
+      "deltas_vs_v1": {
+        "pxErrAt512": -0.129
+      }
+    }
+  },
+  "bands": {
+    "clean": {
+      "exactOhmAcc": 1.0,
+      "perBandAcc": 1.0,
+      "revAcc": 1.0
+    },
+    "phone_stress": {
+      "exactOhmAcc": 0.9975,
+      "perBandAcc": 0.9994,
+      "revAcc": 1.0
+    },
+    "gate": {
+      "passed": true,
+      "baseline_v1": {
+        "exactOhmAcc": 0.9997,
+        "perBandAcc": 0.9999
+      },
+      "deltas_vs_v1": {
+        "exactOhmAcc": 0.0003,
+        "perBandAcc": 0.0001
+      }
+    }
+  }
+}

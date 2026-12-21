@@ -1,0 +1,13 @@
+{
+  "version": "1.0.0-pro",
+  "license": "Apache-2.0",
+  "kpts": {
+    "pxErrAt512": 1.177,
+    "blankConfMax": 0.0037
+  },
+  "bands": {
+    "exactOhmAcc": 0.9992,
+    "perBandAcc": 0.9998,
+    "revAcc": 1.0
+  }
+}

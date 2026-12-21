@@ -1,0 +1,20 @@
+{
+  "clean": {
+    "n": 120,
+    "uvL1": 0.00126,
+    "jacPosPct": 99.995,
+    "cleanPsnr": 30.64
+  },
+  "stress": {
+    "n": 120,
+    "uvL1": 0.00132,
+    "jacPosPct": 99.995,
+    "cleanPsnr": NaN
+  },
+  "gate": {
+    "passed": false,
+    "failed": [
+      "stress.cleanPsnr=invalid(nan)"
+    ]
+  }
+}

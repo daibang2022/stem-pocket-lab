@@ -1,0 +1,68 @@
+{
+  "version": "1.0.0-pro",
+  "license": "Apache-2.0",
+  "inputShape": [
+    1,
+    3,
+    128,
+    512
+  ],
+  "outputs": [
+    "mm_norm",
+    "scale_logits",
+    "present_logit"
+  ],
+  "scaleTypes": [
+    "caliper_002",
+    "caliper_005",
+    "micrometer_001"
+  ],
+  "scaleSpecs": {
+    "caliper_002": {
+      "id": 0,
+      "resolution_mm": 0.02,
+      "max_mm": 100.0,
+      "divs": 50,
+      "span_mm": 49.0,
+      "tick_step_mm": 0.98
+    },
+    "caliper_005": {
+      "id": 1,
+      "resolution_mm": 0.05,
+      "max_mm": 100.0,
+      "divs": 20,
+      "span_mm": 19.0,
+      "tick_step_mm": 0.95
+    },
+    "micrometer_001": {
+      "id": 2,
+      "resolution_mm": 0.01,
+      "max_mm": 25.0,
+      "divs": 50,
+      "pitch_mm": 0.5
+    }
+  },
+  "mean": [
+    0.485,
+    0.456,
+    0.406
+  ],
+  "std": [
+    0.229,
+    0.224,
+    0.225
+  ],
+  "parityDiff": 4e-06,
+  "onnxBytes": 4657298,
+  "test": {
+    "maeMm": 0.0922,
+    "within05MmRate": 0.9965,
+    "maeByScale": {
+      "caliper_002": 0.1089,
+      "caliper_005": 0.1194,
+      "micrometer_001": 0.0478
+    },
+    "scaleAcc": 1.0,
+    "presentAcc": 1.0
+  }
+}

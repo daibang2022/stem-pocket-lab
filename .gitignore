@@ -1,0 +1,20 @@
+node_modules/
+dist/
+public/ort/
+# scratch build output if tests are ever compiled with tsc
+.test-dist/
+# screenshots captured while testing the UI
+gui-test-screenshots/
+
+# editor / OS junk
+.DS_Store
+Thumbs.db
+*.log
+.vscode/
+.idea/
+
+# local scratch / download caches / internal agent plans
+_downloads/
+.perch/
+plans/
+ZCODE_GOAL.md

@@ -1,0 +1,20 @@
+{
+  "clean": {
+    "n": 400,
+    "maeMm": 0.1005,
+    "within05MmRate": 0.9917,
+    "scaleAcc": 1.0,
+    "presentAcc": 1.0
+  },
+  "stress": {
+    "n": 400,
+    "maeMm": 0.1098,
+    "within05MmRate": 0.9889,
+    "scaleAcc": 1.0,
+    "presentAcc": 1.0
+  },
+  "gate": {
+    "passed": true,
+    "failed": []
+  }
+}

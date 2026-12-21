@@ -1,0 +1,37 @@
+{
+  "name": "stem-pocket-lab",
+  "private": true,
+  "version": "1.0.0",
+  "description": "STEM Pocket Lab — bộ công cụ AI chạy 100% trong trình duyệt (onnxruntime-web)",
+  "type": "module",
+  "engines": {
+    "node": ">=20.19"
+  },
+  "scripts": {
+    "sync:ort": "node scripts/sync-ort-wasm.mjs",
+    "predev": "node scripts/sync-ort-wasm.mjs",
+    "dev": "vite",
+    "prebuild": "node scripts/sync-ort-wasm.mjs",
+    "build": "node scripts/check-line-limit.mjs && tsc --noEmit && vite build",
+    "prepreview": "node scripts/sync-ort-wasm.mjs",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit",
+    "test": "node --import ./tests/_loader.mjs --test \"tests/*.test.mjs\"",
+    "check:lines": "node scripts/check-line-limit.mjs",
+    "check:assets": "node scripts/verify-assets.mjs",
+    "verify": "npm run check:lines && npm run check:assets && npm run typecheck && npm test && npm run build",
+    "postinstall": "node scripts/sync-ort-wasm.mjs"
+  },
+  "dependencies": {
+    "onnxruntime-web": "^1.31.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "typescript": "^5.9.3",
+    "vite": "^8.4.4"
+  }
+}

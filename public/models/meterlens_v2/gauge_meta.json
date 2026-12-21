@@ -1,0 +1,41 @@
+{
+  "model": "mobilenetv3_large_100",
+  "version": "1.0.0",
+  "license": "Apache-2.0",
+  "inputSize": 384,
+  "mean": [
+    0.485,
+    0.456,
+    0.406
+  ],
+  "std": [
+    0.229,
+    0.224,
+    0.225
+  ],
+  "keypointNames": [
+    "center",
+    "tip",
+    "tick_min",
+    "tick_t1",
+    "tick_t2",
+    "tick_max"
+  ],
+  "kindNames": [
+    "fan",
+    "dial",
+    "linear"
+  ],
+  "outputNames": {
+    "keypoints": "keypoints",
+    "conf": "conf",
+    "kindLogits": "kind_logits"
+  },
+  "onnxParityMaxDiff": 2e-06,
+  "testMetrics": {
+    "pxErrAt512": 0.661,
+    "maePctFs": 0.844,
+    "kindAcc": 1.0,
+    "blankConfMax": 0.0
+  }
+}

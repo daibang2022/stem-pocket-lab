@@ -1,0 +1,138 @@
+/* Pages: home (hero + picker) and the lens workspace grid. */
+.page {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 16px 16px 48px;
+}
+
+@media (min-width: 768px) {
+  .page {
+    padding: 24px 24px 64px;
+  }
+}
+
+.app__loading,
+.result__empty,
+.params__empty {
+  color: var(--text-muted);
+  font-size: 15px;
+}
+
+/* home */
+.hero {
+  padding: 20px 0 24px;
+}
+
+.hero__eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--accent-strong);
+  background: var(--accent-soft);
+}
+
+.hero h1 {
+  margin-top: 14px;
+  font-size: clamp(26px, 5.2vw, 42px);
+  font-weight: 800;
+  letter-spacing: -0.025em;
+}
+
+.hero p {
+  margin-top: 12px;
+  max-width: 620px;
+  color: var(--text-muted);
+}
+
+.hero__points {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 20px;
+  margin: 14px 0 0;
+  padding: 0;
+  list-style: none;
+  font-size: 14px;
+  color: var(--text-muted);
+}
+
+.hero__points li {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.home__foot {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 16px;
+  justify-content: space-between;
+  margin-top: 40px;
+  padding-top: 16px;
+  border-top: 1px solid var(--border);
+  font-size: 13px;
+  color: var(--text-faint);
+}
+
+/* lens page */
+.lens__head {
+  margin-bottom: 16px;
+}
+
+.lens__head h1 {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: clamp(22px, 4vw, 30px);
+  font-weight: 800;
+}
+
+.lens__head p {
+  margin-top: 6px;
+  color: var(--text-muted);
+  font-size: 15px;
+}
+
+.workspace {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 20px;
+}
+
+@media (min-width: 980px) {
+  .workspace {
+    grid-template-columns: minmax(0, 1.6fr) minmax(320px, 1fr);
+    align-items: start;
+  }
+}
+
+.workspace__main,
+.workspace__side {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  min-width: 0;
+}
+
+/* lens picker grid */
+.picker {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 12px;
+}
+
+@media (min-width: 560px) {
+  .picker {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 980px) {
+  .picker {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 16px;
+  }
+}
